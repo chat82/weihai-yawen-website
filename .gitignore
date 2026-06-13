@@ -1,0 +1,7 @@
+.tools/
+*.zip
+.deploy-assets.json
+.github-device-flow.json
+.gh-auth-*.txt
+Thumbs.db
+.DS_Store

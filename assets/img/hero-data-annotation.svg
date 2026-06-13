@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 680" role="img" aria-labelledby="title desc">
+  <title id="title">AI 数据标注工作台</title>
+  <desc id="desc">一个展示道路场景目标检测、多模态文本处理和质量校验的数据标注工作台界面。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8fbfd"/>
+      <stop offset="1" stop-color="#e4f2f1"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef7f6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#17212b" flood-opacity=".16"/>
+    </filter>
+  </defs>
+  <rect width="980" height="680" rx="22" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="62" y="64" width="856" height="552" rx="18" fill="#fff"/>
+  </g>
+  <rect x="62" y="64" width="856" height="62" rx="18" fill="#17212b"/>
+  <circle cx="102" cy="95" r="8" fill="#d75f4d"/>
+  <circle cx="130" cy="95" r="8" fill="#f4b942"/>
+  <circle cx="158" cy="95" r="8" fill="#5aa469"/>
+  <rect x="210" y="84" width="224" height="20" rx="10" fill="#344554"/>
+  <rect x="702" y="82" width="156" height="24" rx="12" fill="#087b83"/>
+
+  <rect x="92" y="154" width="530" height="334" rx="14" fill="#20313d"/>
+  <path d="M92 402 L235 306 L360 371 L486 258 L622 346 L622 488 L92 488 Z" fill="#334b58"/>
+  <path d="M92 436 C190 404 276 407 360 438 C452 472 526 462 622 424 L622 488 L92 488 Z" fill="#425f61"/>
+  <path d="M310 488 L386 330 L460 488" fill="#2a3b46"/>
+  <path d="M352 488 L392 336 L432 488" fill="#f5f8fb" opacity=".84"/>
+  <path d="M393 352 L392 488" stroke="#17212b" stroke-width="3" opacity=".38"/>
+
+  <g fill="none" stroke-width="4">
+    <rect x="143" y="278" width="112" height="70" rx="7" stroke="#f4b942"/>
+    <rect x="432" y="292" width="94" height="58" rx="7" stroke="#5aa469"/>
+    <rect x="270" y="240" width="86" height="56" rx="7" stroke="#d75f4d"/>
+    <path d="M147 374 H272" stroke="#f4b942"/>
+    <path d="M432 369 H542" stroke="#5aa469"/>
+    <path d="M270 318 H368" stroke="#d75f4d"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="15" font-weight="700">
+    <text x="145" y="267" fill="#f4b942">Vehicle</text>
+    <text x="432" y="282" fill="#5aa469">Lane</text>
+    <text x="270" y="230" fill="#d75f4d">Pedestrian</text>
+  </g>
+
+  <rect x="650" y="154" width="238" height="130" rx="14" fill="url(#panel)" stroke="#dce4ea"/>
+  <text x="674" y="192" fill="#17212b" font-family="Arial, sans-serif" font-size="22" font-weight="800">多模态任务</text>
+  <rect x="674" y="214" width="158" height="12" rx="6" fill="#087b83" opacity=".9"/>
+  <rect x="674" y="240" width="188" height="10" rx="5" fill="#9fb4bd"/>
+  <rect x="674" y="264" width="126" height="10" rx="5" fill="#9fb4bd"/>
+
+  <rect x="650" y="306" width="238" height="182" rx="14" fill="#fff" stroke="#dce4ea"/>
+  <text x="674" y="344" fill="#17212b" font-family="Arial, sans-serif" font-size="22" font-weight="800">质量校验</text>
+  <g transform="translate(674 368)">
+    <rect width="174" height="14" rx="7" fill="#e5ecef"/>
+    <rect width="132" height="14" rx="7" fill="#087b83"/>
+    <text x="0" y="42" fill="#62717f" font-family="Arial, sans-serif" font-size="15">初检 · 复检 · 抽检</text>
+  </g>
+  <g transform="translate(674 434)">
+    <circle cx="12" cy="12" r="12" fill="#5aa469"/>
+    <path d="M6 12 L11 17 L19 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="36" y="5" width="118" height="14" rx="7" fill="#9fb4bd"/>
+  </g>
+
+  <rect x="92" y="516" width="796" height="62" rx="14" fill="#f5f8fb" stroke="#dce4ea"/>
+  <circle cx="130" cy="547" r="15" fill="#087b83"/>
+  <rect x="166" y="536" width="170" height="12" rx="6" fill="#6f8491"/>
+  <rect x="166" y="558" width="116" height="8" rx="4" fill="#b8c6cc"/>
+  <circle cx="402" cy="547" r="15" fill="#f4b942"/>
+  <rect x="438" y="536" width="178" height="12" rx="6" fill="#6f8491"/>
+  <rect x="438" y="558" width="124" height="8" rx="4" fill="#b8c6cc"/>
+  <circle cx="682" cy="547" r="15" fill="#d75f4d"/>
+  <rect x="718" y="536" width="118" height="12" rx="6" fill="#6f8491"/>
+  <rect x="718" y="558" width="88" height="8" rx="4" fill="#b8c6cc"/>
+</svg>
